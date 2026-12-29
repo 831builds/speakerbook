@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aar
+*.jks
+*.keystore
+.idea/
+# Voices are downloaded by the app, not stored here
+voices-local/
+
+# Unfinished tests
+tests-later/

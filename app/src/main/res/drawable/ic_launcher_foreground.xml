@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open book silhouette -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M28,38 C36,34 45,35 52,40 L52,74 C45,69 36,68 28,72 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M80,38 C72,34 63,35 56,40 L56,74 C63,69 72,68 80,72 Z" />
+    <!-- Sound waves above book -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FEF3C7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M45,29 C50,24 58,24 63,29" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FDE68A"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M39,23 C47,16 61,16 69,23" />
+</vector>

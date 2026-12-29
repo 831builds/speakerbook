@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>SpeakerBook: your books, read aloud</title>
+<meta name="description" content="A free Android app that reads your EPUB and text files aloud with 27 natural voices. Works without internet once it's set up.">
+<meta name="theme-color" content="#14694a">
+<meta property="og:title" content="SpeakerBook">
+<meta property="og:description" content="Reads your EPUB and text files aloud with 27 natural voices. Free for Android.">
+<meta property="og:image" content="https://831builds.github.io/speakerbook/img/share.jpg">
+<meta property="og:url" content="https://831builds.github.io/speakerbook/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band top">
+  <nav><a href="https://831builds.github.io/">831Builds</a><a href="#how">How it works</a><a href="#install">Install</a><a href="#safe">Is it safe?</a></nav>
+  <div class="hero">
+    <div class="intro">
+      <h1>SpeakerBook</h1>
+      <p>Turns the books on your Android phone into audiobooks. Pick a voice, press play, and it reads to you.</p>
+      <a class="get" href="https://github.com/831builds/speakerbook/releases/download/v1.0.0/SpeakerBook.apk">Download for Android</a>
+      <p class="small">Free. Version 1.0.0, 22 MB, plus a one-time 354 MB voice download.<br>For Android 8 or newer.</p>
+    </div>
+    <div class="page">
+      <p class="book">Moby-Dick, by Herman Melville</p>
+      <p class="text" id="text"><span>Call me Ishmael.</span> <span>Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.</span></p>
+      <div class="player">
+        <button type="button" id="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="shape" d="M7 4.500v15l12.500-7.500z"/></svg></button>
+        <div class="voices" id="voices" role="group" aria-label="Choose a voice">
+          <button type="button" data-v="heart" aria-pressed="true">Heart</button><button type="button" data-v="michael" aria-pressed="false">Michael</button><button type="button" data-v="emma" aria-pressed="false">Emma</button><button type="button" data-v="george" aria-pressed="false">George</button>
+        </div>
+      </div>
+      <p class="tip">Press play. These are real recordings of the app's voices.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="how">
+  <h2>Open a book and listen</h2>
+  <div class="how">
+    <ol>
+      <li><h3>Add something to read</h3><p>Open an EPUB or TXT file from your phone, paste some text, or share an article to it from another app.</p></li>
+      <li><h3>Choose a voice</h3><p>There are 27, American and British. You can also change the speed and the text size.</p></li>
+      <li><h3>Press play</h3><p>It highlights the part it's reading. Tap any paragraph to jump there. It keeps going with the screen off, and it remembers your place.</p></li>
+    </ol>
+
+  </div>
+</section>
+
+<section class="band dark" id="install">
+  <h2>Put it on your phone</h2>
+  <ol class="steps">
+    <li><b>Tap Download for Android</b> on your phone, then open the file.</li>
+    <li><b>Android will warn you</b>, because the app isn't from the Play Store. If you downloaded it from this page, allow your browser to install it. You can turn that back off afterward. If you're not sure, don't install it.</li>
+    <li><b>Open SpeakerBook and tap Download voices.</b> It's 354 MB, so use Wi-Fi. Keep the app open until it finishes. You only do this once, and then it works without internet.</li>
+  </ol>
+  <p class="note">You'll need about 500 MB of free space. A newer phone reads more smoothly. Older ones may pause between paragraphs.</p>
+  <details>
+    <summary>Check that your download is genuine</summary>
+    <p>On a computer, this file's SHA-256 fingerprint should be:</p>
+    <pre>200b0e382e8642059cb8dc37abfcd719b89225d75fa6f79a53cd2d962404fca1</pre>
+  </details>
+</section>
+
+<section class="band pale" id="safe">
+  <h2>Your books stay on your phone</h2>
+  <div class="cols">
+    <div><h3>Privacy and safety</h3><ul>
+      <li>No accounts, ads or tracking.</li>
+      <li>It goes online once, to get the voices from Hugging Face, a site that hosts AI models. Like any website, they can see your internet address. Your books are never sent anywhere.</li>
+      <li>The app checks that the voices are the official ones before using them.</li>
+      <li>It only sees the files you pick. It can't look through the rest of your phone.</li>
+      <li>All of the <a href="https://github.com/831builds/speakerbook">code is public</a>, so anyone can check it.</li>
+    </ul></div>
+    <div><h3>What it can't do</h3><ul>
+      <li>It can't open books with copy protection, such as most Kindle books.</li>
+      <li>It doesn't open PDFs.</li>
+      <li>The voices are for English.</li>
+      <li>It sometimes says a name or an odd word wrong.</li>
+      <li>This first version is brand new and hasn't been tested much yet, so you may run into bugs.</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+
+<footer class="band dark">
+  <a class="get" href="https://github.com/831builds/speakerbook/releases/download/v1.0.0/SpeakerBook.apk">Download for Android</a>
+  <p><a href="https://831builds.github.io/">More games and apps by 831Builds</a><br><a href="https://github.com/831builds/speakerbook/issues">Report a problem</a></p>
+  <p class="small">SpeakerBook is free software under the <a href="https://github.com/831builds/speakerbook/blob/main/LICENSE">GNU GPL version 3</a>. The voices are <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a>, by hexgrad, under the Apache License 2.0. <a href="https://github.com/831builds/speakerbook#license">Everything it's built with</a>.</p>
+</footer>
+<audio id="audio" preload="none"></audio>
+<script src="demo.js"></script>
+</body>
+</html>
